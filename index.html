@@ -1,0 +1,207 @@
+﻿<!DOCTYPE html>
+<html class="scroll-smooth" lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Omar Zayas | Oncología Médica de Precisión</title>
+  <meta name="description" content="Oncólogo médico en Monterrey especializado en tumores ginecológicos y genitourinarios. Consulta oncológica, aseguradoras, formación, investigación y contacto." />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            surface: "#f7fafc",
+            primary: "#002045",
+            "primary-container": "#1a365d",
+            "on-primary": "#ffffff",
+            "on-primary-container": "#d6e3ff",
+            "surface-container-low": "#f1f4f6",
+            "surface-container-lowest": "#ffffff",
+            "on-surface": "#181c1e",
+            "on-surface-variant": "#43474e",
+            "outline-variant": "#c4c6cf",
+            tertiary: "#002626",
+            "on-tertiary": "#ffffff"
+          },
+          fontFamily: {
+            headline: ["Manrope", "sans-serif"],
+            body: ["Inter", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-blue-100 selection:text-primary">
+  <a class="whatsapp-float" href="https://wa.me/528126026886?text=Hola%2C%20vi%20su%20p%C3%A1gina%20y%20quisiera%20agendar%20una%20consulta" target="_blank" rel="noopener noreferrer" aria-label="Abrir WhatsApp">
+    <span class="whatsapp-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M19.11 17.27c-.27-.14-1.57-.77-1.81-.86-.24-.09-.42-.14-.59.14-.18.27-.68.86-.84 1.04-.15.18-.31.2-.58.07-.27-.14-1.15-.42-2.19-1.33-.81-.72-1.36-1.6-1.52-1.87-.16-.27-.02-.41.12-.55.12-.12.27-.31.41-.46.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.59-1.43-.81-1.95-.21-.51-.43-.43-.59-.44h-.5c-.18 0-.48.07-.73.34-.25.27-.95.93-.95 2.26s.98 2.62 1.12 2.8c.14.18 1.92 2.92 4.66 4.1.65.28 1.16.45 1.56.58.65.2 1.24.17 1.71.1.52-.08 1.57-.64 1.79-1.27.22-.62.22-1.16.15-1.27-.06-.11-.24-.17-.5-.31Z"/><path fill-rule="evenodd" clip-rule="evenodd" d="M27.1 4.89A14.95 14.95 0 0 0 16.45.5C7.98.5 1.09 7.39 1.09 15.86c0 2.72.71 5.38 2.07 7.72L.5 31.5l8.11-2.61a15.3 15.3 0 0 0 7.84 2.16h.01c8.47 0 15.36-6.89 15.36-15.36 0-4.1-1.6-7.95-4.72-10.8ZM16.46 28.45h-.01c-2.32 0-4.6-.62-6.6-1.8l-.47-.28-4.81 1.55 1.57-4.69-.31-.48a12.7 12.7 0 0 1-1.95-6.87c0-7.02 5.72-12.74 12.75-12.74 3.4 0 6.59 1.32 9 3.72a12.64 12.64 0 0 1 3.73 9c0 7.03-5.72 12.75-12.73 12.75Z"/></svg></span>
+    <span>WhatsApp</span>
+  </a>
+
+  <nav class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md shadow-sm">
+    <div class="px-6 lg:px-8 py-4 max-w-7xl mx-auto">
+      <div class="grid grid-cols-[auto_1fr_auto] items-center gap-6">
+        <span class="text-xl font-bold tracking-tighter text-blue-950 font-headline whitespace-nowrap">Dr. Omar Zayas</span>
+        <div class="hidden lg:flex items-center justify-center gap-10 xl:gap-14 whitespace-nowrap">
+          <a class="font-semibold text-slate-600 hover:text-blue-900 transition-colors" href="index.html">Inicio</a>
+          <a class="font-semibold text-slate-600 hover:text-blue-900 transition-colors" href="tumores-ginecologicos.html">Tumores Ginecológicos</a>
+          <a class="font-semibold text-slate-600 hover:text-blue-900 transition-colors" href="tumores-genitourinarios.html">Tumores Genitourinarios</a>
+        </div>
+        <a class="hidden lg:inline-flex bg-primary text-on-primary px-4 py-2 rounded font-semibold tracking-tight text-sm hover:opacity-90 transition justify-self-end" href="#contact">Agenda tu consulta</a>
+        <button id="menu-btn" class="lg:hidden text-primary" type="button" aria-label="Abrir menú"><span class="material-symbols-outlined">menu</span></button>
+      </div>
+      <div id="mobile-menu" class="hidden lg:hidden flex-col mt-4 bg-white/95 backdrop-blur-md p-4 rounded-lg shadow-md gap-3">
+        <a class="font-bold text-slate-700 hover:text-blue-900" href="index.html">Inicio</a>
+        <a class="font-bold text-slate-700 hover:text-blue-900" href="tumores-ginecologicos.html">Tumores Ginecológicos</a>
+        <a class="font-bold text-slate-700 hover:text-blue-900" href="tumores-genitourinarios.html">Tumores Genitourinarios</a>
+        <a class="bg-primary text-on-primary px-6 py-3 rounded font-bold text-center" href="#contact">Agenda tu consulta</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="pt-20">
+    <section class="relative min-h-[750px] flex items-center overflow-hidden grid-pattern" id="top">
+      <div class="max-w-7xl mx-auto px-8 w-full grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div class="z-10">
+          <span class="inline-block px-3 py-1 bg-primary-container text-on-primary-container text-sm font-bold tracking-[0.15rem] uppercase mb-6 rounded-sm">Oncología Médica de Vanguardia</span>
+          <h1 class="font-headline text-4xl md:text-5xl lg:text-6xl font-extrabold text-primary leading-[1.1] tracking-tight mb-6 text-left max-w-2xl">Liderazgo en oncología médica y medicina de precisión</h1>
+          <p class="text-on-surface-variant max-w-xl mb-10 leading-relaxed">El Dr. Omar Alejandro Zayas-Villanueva integra medicina de precisión, biología molecular, inmunoterapia y evidencia internacional para orientar decisiones terapéuticas desde el diagnóstico, la segunda opinión o el seguimiento oncológico.</p>
+          <div class="flex flex-wrap gap-4">
+            <a class="bg-primary text-on-primary px-8 py-4 rounded-md font-bold text-sm tracking-tight flex items-center gap-2 hover:shadow-lg transition-all group" href="#contact">Agenda tu consulta <span class="material-symbols-outlined text-lg group-hover:translate-x-1 transition-transform">arrow_forward</span></a>
+          </div>
+        </div>
+        <div class="relative group">
+          <div class="absolute -inset-4 bg-primary/5 rounded-full blur-3xl group-hover:bg-primary/10 transition-colors"></div>
+          <img alt="Dr. Omar Alejandro Zayas-Villanueva" class="hero-portrait relative rounded-xl w-full h-[600px] object-cover object-top shadow-2xl transition-all duration-700" src="assets/Dr Omar 2.jpeg" />
+          <div class="hero-note absolute bottom-8 -left-8 bg-surface-container-lowest p-6 max-w-xs rounded-lg border-l-4 border-primary">
+            <p class="text-primary font-headline font-bold text-lg leading-tight mb-2">Compromiso con la precisión</p>
+            <p class="text-on-surface-variant text-xs">Consulta oncológica, orientación diagnóstica y planes terapéuticos personalizados basados en evidencia.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-surface-container-low" id="general">
+      <div class="max-w-7xl mx-auto px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-sm font-bold tracking-[0.2em] text-primary uppercase mb-4">Atención Integral</h2>
+          <h3 class="font-headline text-4xl font-extrabold text-primary mb-6">Dos áreas de alta especialidad en un mismo enfoque clínico</h3>
+          <p class="text-on-surface-variant max-w-3xl mx-auto text-lg">La atención oncológica se personaliza de acuerdo con el tipo de tumor, el estadio, los biomarcadores disponibles, los tratamientos previos y los objetivos de cada paciente.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <a href="tumores-ginecologicos.html" class="group block bg-white rounded-xl p-8 shadow-sm border border-outline-variant/30 hover:shadow-xl transition">
+            <div class="h-64 overflow-hidden rounded-xl mb-6 relative specialty-image-shell">
+              <img alt="Tumores ginecológicos" class="w-full h-full object-cover specialty-placeholder" src="assets/ovario.png" />
+              <div class="specialty-overlay absolute inset-0"></div>
+            </div>
+            <h4 class="font-headline text-3xl font-bold text-primary mb-3">Tumores Ginecológicos</h4>
+            <p class="text-on-surface-variant leading-relaxed">Valoración experta en cáncer de ovario y endometrio, con estrategias basadas en medicina de precisión, tratamiento sistémico y seguimiento especializado.</p>
+          </a>
+          <a href="tumores-genitourinarios.html" class="group block bg-white rounded-xl p-8 shadow-sm border border-outline-variant/30 hover:shadow-xl transition">
+            <div class="h-64 overflow-hidden rounded-xl mb-6 relative specialty-image-shell">
+              <img alt="Tumores genitourinarios" class="w-full h-full object-cover specialty-placeholder" src="assets/prostata.jpg" />
+              <div class="specialty-overlay absolute inset-0"></div>
+            </div>
+            <h4 class="font-headline text-3xl font-bold text-primary mb-3">Tumores Genitourinarios</h4>
+            <p class="text-on-surface-variant leading-relaxed">Abordaje de cáncer de próstata, riñón, vejiga y testículo con integración de inmunoterapia, terapias dirigidas y evaluación multidisciplinaria.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-white" id="insurance">
+      <div class="max-w-6xl mx-auto px-8 text-center">
+        <h2 class="font-headline text-4xl font-extrabold mb-8 leading-tight text-primary">Aseguradoras con Convenio</h2>
+        <p class="text-on-surface-variant mb-12 max-w-2xl mx-auto">Trabajo con las principales aseguradoras para facilitar el acceso a atención oncológica especializada y acompañar el proceso administrativo del paciente.</p>
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-10 items-center">
+          <img src="assets/allianz.png" alt="Allianz" class="h-16 mx-auto object-contain" />
+          <img src="assets/atlas.png" alt="Seguros Atlas" class="h-16 mx-auto object-contain" />
+          <img src="assets/axa.png" alt="AXA Seguros" class="h-16 mx-auto object-contain" />
+          <img src="assets/banorte.png" alt="Seguros Banorte" class="h-16 mx-auto object-contain" />
+          <img src="assets/bupa.png" alt="BUPA" class="h-16 mx-auto object-contain" />
+          <img src="assets/bx+.png" alt="Seguros Bx+" class="h-16 mx-auto object-contain" />
+          <img src="assets/gnp.png" alt="Seguros GNP" class="h-16 mx-auto object-contain" />
+          <img src="assets/mapfre.png" alt="Seguros Mapfre" class="h-16 mx-auto object-contain" />
+          <img src="assets/metlife.png" alt="MetLife" class="h-16 mx-auto object-contain" />
+          <img src="assets/monterrey.png" alt="Seguros Monterrey" class="h-16 mx-auto object-contain" />
+          <img src="assets/plan_seguro.png" alt="Plan Seguro" class="h-16 mx-auto object-contain" />
+          <img src="assets/zurich.png" alt="Seguros Zurich" class="h-16 mx-auto object-contain" />
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-surface-container-low" id="about">
+      <div class="max-w-7xl mx-auto px-8">
+        <div class="flex flex-col lg:flex-row gap-16">
+          <div class="lg:w-1/3">
+            <h2 class="text-sm font-bold tracking-[0.2em] text-primary uppercase mb-4">Trayectoria Académica</h2>
+            <h3 class="font-headline text-4xl font-extrabold text-primary leading-tight">Formación de Clase Mundial</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed mt-6">Formación en instituciones líderes y experiencia clínica enfocada en el manejo de cáncer, medicina de precisión y atención oncológica individualizada.</p>
+            <img src="assets/ESO.jpeg" alt="European School of Oncology" class="h-32 md:h-44 object-contain mx-auto mt-10" />
+          </div>
+          <div class="lg:w-2/3 grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white p-8 rounded-lg shadow-sm"><span class="material-symbols-outlined text-primary mb-4 block">workspace_premium</span><p class="font-bold text-primary mb-2">Certificación Internacional en Oncogeriatría</p><p class="text-on-surface-variant text-sm leading-relaxed">Acreditado por SIOG y Università Cattolica del Sacro Cuore, con enfoque en manejo seguro de pacientes de edad avanzada.</p></div>
+            <div class="bg-white p-8 rounded-lg shadow-sm"><span class="material-symbols-outlined text-primary mb-4 block">science</span><p class="font-bold text-primary mb-2">Biología Molecular</p><p class="text-on-surface-variant text-sm leading-relaxed">Diplomado en Biología Molecular aplicada a la oncología clínica por la Universidad de Lieja, Bélgica.</p></div>
+            <div class="bg-white p-8 rounded-lg shadow-sm"><span class="material-symbols-outlined text-primary mb-4 block">school</span><p class="font-bold text-primary mb-2">Oncología Médica y Medicina Interna</p><p class="text-on-surface-variant text-sm leading-relaxed">Formación en Hospital Universitario “Dr. José Eleuterio González” y Christus Muguerza Hospital Alta Especialidad.</p></div>
+            <div class="bg-white p-8 rounded-lg shadow-sm"><span class="material-symbols-outlined text-primary mb-4 block">psychology</span><p class="font-bold text-primary mb-2">Innovación Clínica</p><p class="text-on-surface-variant text-sm leading-relaxed">Capacitación internacional en aplicaciones de inteligencia artificial para el cuidado de la salud por MIT y Harvard Medical School.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-primary text-on-primary overflow-hidden relative" id="innovation">
+      <div class="absolute inset-0 opacity-10 grid-pattern"></div>
+      <div class="max-w-7xl mx-auto px-8 relative z-10">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span class="inline-block px-3 py-1 bg-tertiary text-on-tertiary text-sm font-bold tracking-[0.2em] uppercase mb-6 rounded-sm">IA-Driven Oncology</span>
+          <h2 class="font-headline text-4xl font-extrabold mb-6 leading-tight">Innovación y Tecnología en Oncología</h2>
+          <p class="text-blue-100 text-base leading-relaxed">El Dr. Zayas integra herramientas tecnológicas, ciencia clínica y medicina de precisión para mejorar la orientación terapéutica.</p>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-8"><span class="material-symbols-outlined text-white mb-6 block">school</span><h3 class="font-bold text-2xl mb-4 text-white">Formación Internacional</h3><p class="text-blue-100 text-sm leading-relaxed mb-8">Certificado por MIT y Harvard Medical School en aplicaciones de inteligencia artificial para el cuidado de la salud.</p><div class="flex flex-wrap items-center justify-center gap-6"><img src="assets/harvard.png" alt="Harvard Medical School" class="max-h-20 object-contain" /><img src="assets/MIT.png" alt="MIT" class="max-h-20 object-contain" /></div></div>
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-8"><span class="material-symbols-outlined text-white mb-6 block">psychology</span><h3 class="font-bold text-2xl mb-4 text-white">Cofundador y CMO de Duppla</h3><p class="text-blue-100 text-sm leading-relaxed mb-8">Lidera el desarrollo de soluciones de IA enfocadas en la prevención y detección temprana del cáncer.</p><div class="flex items-center justify-center"><img src="assets/duppla.png" alt="Duppla" class="max-h-24 object-contain" /></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-surface" id="research">
+      <div class="max-w-7xl mx-auto px-8">
+        <div class="mb-16"><h2 class="text-sm font-bold tracking-[0.2em] text-primary uppercase mb-4">Reconocimiento Global</h2><h3 class="font-headline text-4xl font-extrabold text-primary">Investigación y Liderazgo Científico</h3></div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+          <div><h4 class="font-headline text-xl font-bold text-primary mb-6 flex items-center gap-2"><span class="material-symbols-outlined">article</span>Acciones destacadas</h4><div class="space-y-6"><div class="bg-surface-container-low p-6 rounded border-l-2 border-primary"><span class="text-xs font-bold text-primary bg-primary/10 px-2 py-1 rounded uppercase mb-2 inline-block">JCO</span><p class="font-semibold">Investigador clínico y profesor</p><p class="text-on-surface-variant text-sm mt-1">Docente de posgrado en el Centro Universitario contra el Cáncer (UANL).</p></div><div class="bg-surface-container-low p-6 rounded border-l-2 border-primary"><span class="text-xs font-bold text-primary bg-primary/10 px-2 py-1 rounded uppercase mb-2 inline-block">BMC Cancer</span><p class="font-semibold">Autor internacional</p><p class="text-on-surface-variant text-sm mt-1">Investigaciones publicadas en revistas de alto impacto como Journal of Clinical Oncology, BMC Cancer y Genes.</p></div></div></div>
+          <div><h4 class="font-headline text-xl font-bold text-primary mb-6 flex items-center gap-2"><span class="material-symbols-outlined">corporate_fare</span>Consultor global</h4><p class="text-on-surface-variant mb-8 text-sm leading-relaxed">Conferencista y asesor para líderes de la industria farmacéutica en temas de oncología médica, innovación terapéutica y estándares de tratamiento.</p><div class="grid grid-cols-2 gap-4"><div class="py-4 px-6 border border-outline-variant/30 rounded flex justify-center font-bold text-slate-400">PFIZER</div><div class="py-4 px-6 border border-outline-variant/30 rounded flex justify-center font-bold text-slate-400">MSD</div><div class="py-4 px-6 border border-outline-variant/30 rounded flex justify-center font-bold text-slate-400">BMS</div><div class="py-4 px-6 border border-outline-variant/30 rounded flex justify-center font-bold text-slate-400">Astellas</div><div class="py-4 px-6 border border-outline-variant/30 rounded flex justify-center font-bold text-slate-400">AstraZeneca</div><div class="py-4 px-6 border border-outline-variant/30 rounded flex justify-center font-bold text-slate-400">Bayer</div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-surface-container-low"><div class="max-w-7xl mx-auto px-8"><div class="flex flex-wrap justify-center gap-12 md:gap-24 items-center"><div class="flex items-center gap-4"><span class="font-headline font-extrabold text-2xl text-primary opacity-50">ASCO</span><span class="text-xs font-bold text-on-surface-variant uppercase tracking-widest leading-none">American Society of<br />Clinical Oncology</span></div><div class="flex items-center gap-4"><span class="font-headline font-extrabold text-3xl text-primary opacity-50">ESMO</span><span class="text-xs font-bold text-on-surface-variant uppercase tracking-widest leading-none">European Society for<br />Medical Oncology</span></div><div class="flex items-center gap-4"><span class="font-headline font-extrabold text-3xl text-primary opacity-50">SMeO</span><span class="text-xs font-bold text-on-surface-variant uppercase tracking-widest leading-none">Sociedad Mexicana<br />de Oncología</span></div></div></div></section>
+
+    <section class="py-20 bg-surface overflow-hidden" id="contact">
+      <div class="max-w-7xl mx-auto px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-[1.05fr_0.95fr] gap-14 items-start mb-14">
+          <div>
+            <h2 class="text-sm font-bold tracking-[0.2em] text-primary uppercase mb-4">Contacto Directo</h2>
+            <h3 class="font-headline text-5xl font-extrabold text-primary mb-8 leading-tight text-center lg:text-left">Agende su consulta oncológica</h3>
+            <p class="text-on-surface-variant text-lg mb-8 leading-relaxed">Una valoración especializada permite ordenar la información clínica, definir prioridades y construir un plan de atención basado en evidencia. Agende una consulta con el Dr. Zayas-Villanueva para recibir orientación experta en tumores ginecológicos o genitourinarios.</p>
+            <div class="bg-surface-container-low p-6 rounded-2xl border border-outline-variant/30 text-center"><p class="text-primary font-headline text-2xl font-extrabold mb-3">Agenda tu consulta ahora</p><p class="text-on-surface-variant text-sm leading-relaxed mb-6">Reciba orientación personalizada para tomar decisiones informadas.</p><a href="https://wa.me/528126026886?text=Hola%2C%20quiero%20agendar%20una%20consulta" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-3 bg-primary text-on-primary w-full sm:w-auto px-8 py-4 rounded-md font-bold text-sm tracking-tight hover:shadow-lg transition-all"><span class="whatsapp-icon inline-flex"><svg viewBox="0 0 32 32" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M19.11 17.27c-.27-.14-1.57-.77-1.81-.86-.24-.09-.42-.14-.59.14-.18.27-.68.86-.84 1.04-.15.18-.31.2-.58.07-.27-.14-1.15-.42-2.19-1.33-.81-.72-1.36-1.6-1.52-1.87-.16-.27-.02-.41.12-.55.12-.12.27-.31.41-.46.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.59-1.43-.81-1.95-.21-.51-.43-.43-.59-.44h-.5c-.18 0-.48.07-.73.34-.25.27-.95.93-.95 2.26s.98 2.62 1.12 2.8c.14.18 1.92 2.92 4.66 4.1.65.28 1.16.45 1.56.58.65.2 1.24.17 1.71.1.52-.08 1.57-.64 1.79-1.27.22-.62.22-1.16.15-1.27-.06-.11-.24-.17-.5-.31Z"/><path fill-rule="evenodd" clip-rule="evenodd" d="M27.1 4.89A14.95 14.95 0 0 0 16.45.5C7.98.5 1.09 7.39 1.09 15.86c0 2.72.71 5.38 2.07 7.72L.5 31.5l8.11-2.61a15.3 15.3 0 0 0 7.84 2.16h.01c8.47 0 15.36-6.89 15.36-15.36 0-4.1-1.6-7.95-4.72-10.8ZM16.46 28.45h-.01c-2.32 0-4.6-.62-6.6-1.8l-.47-.28-4.81 1.55 1.57-4.69-.31-.48a12.7 12.7 0 0 1-1.95-6.87c0-7.02 5.72-12.74 12.75-12.74 3.4 0 6.59 1.32 9 3.72a12.64 12.64 0 0 1 3.73 9c0 7.03-5.72 12.75-12.73 12.75Z"/></svg></span>Agenda tu consulta ahora</a></div>
+          </div>
+          <div class="contact-photo-shell rounded-2xl overflow-hidden shadow-lg aspect-[5/5]"><img alt="Fotografía del Dr. Omar Alejandro Zayas-Villanueva" class="w-full h-full object-cover object-top" src="assets/Dr Omar 1.jpeg" /></div>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div class="location-card h-full overflow-hidden p-8 border border-outline-variant/20"><div class="flex gap-4 mb-6"><span class="material-symbols-outlined text-primary text-3xl">location_on</span><div><p class="font-headline text-2xl font-extrabold text-primary mb-4">Christus Muguerza</p><p class="font-bold text-primary mb-1">Teléfono</p><p class="text-on-surface-variant text-sm mb-4">+52 81 2602 6886</p><p class="font-bold text-primary mb-1">Whatsapp</p><p class="text-on-surface-variant text-sm mb-4">+52 81 2602 6886</p><p class="font-bold text-primary mb-1">Correo electrónico</p><p class="text-on-surface-variant text-sm mb-4">dromarzayas@gmail.com</p><p class="font-bold text-primary mb-1">Dirección</p><p class="text-on-surface-variant text-sm leading-relaxed">Torre José A. Muguerza, Piso 6, Consultorio 612<br />Av. Belisario Domínguez 2602, Col. Obispado, C.P. 64060, Monterrey, N.L.</p></div></div><a href="https://maps.app.goo.gl/fsimAcvR58uouffu9" target="_blank" rel="noopener noreferrer" class="block rounded-xl overflow-hidden map-link" aria-label="Ver ubicación de Christus Muguerza en Google Maps"><img alt="Mapa Christus Muguerza" class="w-full h-56 object-cover" src="assets/Dirección.png" /></a></div>
+          <div class="location-card h-full overflow-hidden p-8 border border-outline-variant/20"><div class="flex gap-4 mb-6"><span class="material-symbols-outlined text-primary text-3xl">location_on</span><div><p class="font-headline text-2xl font-extrabold text-primary mb-4">Oncare</p><p class="font-bold text-primary mb-1">Teléfono</p><p class="text-on-surface-variant text-sm mb-4">+52 81 8218 8555</p><p class="font-bold text-primary mb-1">Whatsapp</p><p class="text-on-surface-variant text-sm mb-4">+52 81 2108 2008</p><p class="font-bold text-primary mb-1">Correo electrónico</p><p class="text-on-surface-variant text-sm mb-4">dromarzayas@gmail.com</p><p class="font-bold text-primary mb-1">Dirección</p><p class="text-on-surface-variant text-sm leading-relaxed">Calzada San Pedro 255 Sur<br />Col. del Valle, C.P. 66220, San Pedro Garza García, N.L.</p></div></div><a href="https://maps.app.goo.gl/2CJQBbryRvj62c1M9" target="_blank" rel="noopener noreferrer" class="block rounded-xl overflow-hidden map-link" aria-label="Ver ubicación de Oncare en Google Maps"><img alt="Mapa Oncare" class="w-full h-56 object-cover" src="assets/oncare.png" /></a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="w-full border-t border-slate-200 bg-slate-50"><div class="flex flex-col md:flex-row justify-between items-center px-12 py-10 w-full max-w-7xl mx-auto"><div class="mb-8 md:mb-0"><span class="font-headline font-semibold text-blue-950 block mb-2">Dr. Omar Alejandro Zayas-Villanueva</span><p class="text-slate-500 text-sm max-w-xs">Cédula de Oncología Médica: 11559640<br />Cédula de Medicina General: 6028154</p></div><p class="text-slate-500 text-xs">© 2026 Dr. Omar Alejandro Zayas-Villanueva. Todos los derechos reservados.</p></div></footer>
+  <script src="site.js"></script>
+</body>
+</html>
+
