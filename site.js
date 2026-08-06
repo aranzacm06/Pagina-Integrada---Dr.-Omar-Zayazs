@@ -14,3 +14,11 @@ if (menuBtn && mobileMenu) {
     });
   });
 }
+
+document.querySelectorAll('a[href*="wa.me"]').forEach((link) => {
+  link.addEventListener("click", (event) => {
+    if (typeof reportWhatsappConversion !== "function") return;
+    event.preventDefault();
+    reportWhatsappConversion(link.href);
+  });
+});
